@@ -1,0 +1,15 @@
+# Сборочные артефакты .NET
+bin/
+obj/
+dist/
+.vs/
+*.user
+*.suo
+
+# Локальная настройка пути к MYAU (не часть поставки)
+myau_path.txt
+
+# Временные файлы LibreOffice/Office
+~$*.docx
+~$*.xlsx
+.~lock.*
