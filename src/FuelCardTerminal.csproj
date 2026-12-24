@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>FuelCardTerminal</RootNamespace>
+    <AssemblyName>FuelCardTerminal</AssemblyName>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <AssemblyTitle>АЗС «Нефтяная» — терминал продажи топливных карт</AssemblyTitle>
+    <Product>Терминал продажи топливных карт АЗС «Нефтяная»</Product>
+    <Company>АЗС «Нефтяная»</Company>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <InformationalVersion>1.0.0</InformationalVersion>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Локальная копия MYAU — безопасный fallback, если папка пользователя недоступна. -->
+    <None Include="..\MYAU\**\*.*" Link="MYAU\%(RecursiveDir)%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+
+</Project>
